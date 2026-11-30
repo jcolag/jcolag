@@ -8,6 +8,7 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 
 |Title|Date|
 |-----|-------|
+|[Free Culture, Creator Responsibilities, part 1](https://john.colagioia.net/blog/2026/11/29/free-culture-creators-2.html)|Sun Nov 29 2026|
 |[Free Culture Book Club — Draketos Songbook](https://john.colagioia.net/blog/2026/11/28/draketos.html)|Sat Nov 28 2026|
 |[Toots 🦣 from 11/23 to 11/27](https://john.colagioia.net/blog/2026/11/27/week.html)|Fri Nov 27 2026|
 |[Real Life in Star Trek, Blood Oath](https://john.colagioia.net/blog/2026/11/26/blood-oath.html)|Thu Nov 26 2026|
@@ -17,7 +18,6 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 |[Free Culture Book Club — GOSH Ops](https://john.colagioia.net/blog/2026/11/21/gosh-ops.html)|Sat Nov 21 2026|
 |[Toots 🦣 from 11/16 to 11/20](https://john.colagioia.net/blog/2026/11/20/week.html)|Fri Nov 20 2026|
 |[Real Life in Star Trek, Profit and Loss](https://john.colagioia.net/blog/2026/11/19/profit-loss.html)|Thu Nov 19 2026|
-|[Literate Programming with Noweb](https://john.colagioia.net/blog/2026/11/18/literate.html)|Wed Nov 18 2026|
 
 Feel free to suggest ideas on any project or just poke at me to say "hi." Not literally poke, though. Have some self-respect.
 
