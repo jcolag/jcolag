@@ -8,6 +8,7 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 
 |Title|Date|
 |-----|-------|
+|[Developer Diary, Civil Aviation Day](https://john.colagioia.net/blog/2026/12/07/aviation.html)|Mon Dec 07 2026|
 |[Where We’ve Lost](https://john.colagioia.net/blog/2026/12/06/lost.html)|Sun Dec 06 2026|
 |[Free Culture Book Club — Because of Him](https://john.colagioia.net/blog/2026/12/05/because-him.html)|Sat Dec 05 2026|
 |[Toots 🦣 from 11/30 to 12/04](https://john.colagioia.net/blog/2026/12/04/week.html)|Fri Dec 04 2026|
@@ -17,7 +18,6 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 |[Free Culture Book Club — Draketos Songbook](https://john.colagioia.net/blog/2026/11/28/draketos.html)|Sat Nov 28 2026|
 |[Toots 🦣 from 11/23 to 11/27](https://john.colagioia.net/blog/2026/11/27/week.html)|Fri Nov 27 2026|
 |[Real Life in Star Trek, Blood Oath](https://john.colagioia.net/blog/2026/11/26/blood-oath.html)|Thu Nov 26 2026|
-|[Licensing with REUSE](https://john.colagioia.net/blog/2026/11/25/reuse.html)|Wed Nov 25 2026|
 
 Feel free to suggest ideas on any project or just poke at me to say "hi." Not literally poke, though. Have some self-respect.
 
