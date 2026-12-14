@@ -8,6 +8,7 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 
 |Title|Date|
 |-----|-------|
+|[Things That Worked (and Didn’t) in 2026](https://john.colagioia.net/blog/2026/12/13/worked-2026.html)|Sun Dec 13 2026|
 |[Free Culture Book Club — Roboden](https://john.colagioia.net/blog/2026/12/12/roboden.html)|Sat Dec 12 2026|
 |[Toots 🦣 from 12/07 to 12/11](https://john.colagioia.net/blog/2026/12/11/week.html)|Fri Dec 11 2026|
 |[Real Life in Star Trek, The Maquis part 2](https://john.colagioia.net/blog/2026/12/10/maquis-part-2.html)|Thu Dec 10 2026|
@@ -17,7 +18,6 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 |[Toots 🦣 from 11/30 to 12/04](https://john.colagioia.net/blog/2026/12/04/week.html)|Fri Dec 04 2026|
 |[Real Life in Star Trek, The Maquis, part 1](https://john.colagioia.net/blog/2026/12/03/maquis-part-1.html)|Thu Dec 03 2026|
 |[Developer Diary, Bonifacio Day](https://john.colagioia.net/blog/2026/11/30/bonifacio.html)|Mon Nov 30 2026|
-|[Free Culture, Creator Responsibilities, part 1](https://john.colagioia.net/blog/2026/11/29/free-culture-creators-2.html)|Sun Nov 29 2026|
 
 Feel free to suggest ideas on any project or just poke at me to say "hi." Not literally poke, though. Have some self-respect.
 
