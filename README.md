@@ -8,6 +8,7 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 
 |Title|Date|
 |-----|-------|
+|[Toots 🦣 from 12/21 to 12/25](https://john.colagioia.net/blog/2026/12/25/week.html)|Fri Dec 25 2026|
 |[Real Life in Star Trek, Crossover](https://john.colagioia.net/blog/2026/12/24/crossover.html)|Thu Dec 24 2026|
 |[Developer Diary, Winter Solstice](https://john.colagioia.net/blog/2026/12/21/solstice.html)|Mon Dec 21 2026|
 |[Zifan Roshwam under the Longest Night](https://john.colagioia.net/blog/2026/12/20/roshwam-2026.html)|Sun Dec 20 2026|
@@ -17,7 +18,6 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 |[Developer Diary, Montgolfier Flight](https://john.colagioia.net/blog/2026/12/14/montgolfier.html)|Mon Dec 14 2026|
 |[Things That Worked (and Didn’t) in 2026](https://john.colagioia.net/blog/2026/12/13/worked-2026.html)|Sun Dec 13 2026|
 |[Free Culture Book Club — Roboden](https://john.colagioia.net/blog/2026/12/12/roboden.html)|Sat Dec 12 2026|
-|[Toots 🦣 from 12/07 to 12/11](https://john.colagioia.net/blog/2026/12/11/week.html)|Fri Dec 11 2026|
 
 Feel free to suggest ideas on any project or just poke at me to say "hi." Not literally poke, though. Have some self-respect.
 
