@@ -8,6 +8,7 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 
 |Title|Date|
 |-----|-------|
+|[🔭 Looking Back on 2026](https://john.colagioia.net/blog/2026/12/27/review-2026.html)|Sun Dec 27 2026|
 |[Free Culture Book Club — Army Prototypes, part 1](https://john.colagioia.net/blog/2026/12/26/prototype-1.html)|Sat Dec 26 2026|
 |[Toots 🦣 from 12/21 to 12/25](https://john.colagioia.net/blog/2026/12/25/week.html)|Fri Dec 25 2026|
 |[Real Life in Star Trek, Crossover](https://john.colagioia.net/blog/2026/12/24/crossover.html)|Thu Dec 24 2026|
@@ -17,7 +18,6 @@ Here's a sample of topics I've been talking about, this past week or so on the b
 |[Toots 🦣 from 12/14 to 12/18](https://john.colagioia.net/blog/2026/12/18/week.html)|Fri Dec 18 2026|
 |[Real Life in Star Trek, The Wire](https://john.colagioia.net/blog/2026/12/17/wire.html)|Thu Dec 17 2026|
 |[Developer Diary, Montgolfier Flight](https://john.colagioia.net/blog/2026/12/14/montgolfier.html)|Mon Dec 14 2026|
-|[Things That Worked (and Didn’t) in 2026](https://john.colagioia.net/blog/2026/12/13/worked-2026.html)|Sun Dec 13 2026|
 
 Feel free to suggest ideas on any project or just poke at me to say "hi." Not literally poke, though. Have some self-respect.
 
